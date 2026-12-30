@@ -189,6 +189,9 @@ nav {
 
 /* about me */
 
+.links{
+    text-decoration: none;
+}
 .heading{
     color: #e0e0e0;
     font-size: 2rem;
